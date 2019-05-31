@@ -43,7 +43,7 @@ Note: The appSettings keys are automatically added to your web.config file if yo
 How to Use reCAPTCHA in MVC Web Application
 Add the reCAPTCHA Control to Your MVC View
 ```csharp
-@using reCAPTCHA.MVC
+@using DNMOFT.reCAPTCHA.MVC
 @using (Html.BeginForm())
 {
     @Html.Recaptcha(publicKey:"xxxxxxxxxxxxx",theme: CaptchaTheme.Dark,type:CaptchaType.Image, 
